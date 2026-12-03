@@ -1,21 +1,18 @@
-## Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
-## IMPLEMENTATION OF THE BACK END OF THE COMPILER
-
-## Reference number:212225040338
-## Date : 30/11/2026
-## Aim :
+# Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
+IMPLEMENTATION OF THE BACK END OF THE COMPILER 
+# Date : 28/11/2026
+# Reg : 212225040338
+# Aim : 
 To write a program to implement the back end of the compiler.
-
-## ALGORITHM
-```
-1.Start the program.
-2.Get the three variables from statements and stored in the text file k.txt.
-3.Compile the program and give the path of the source file.
-4.Execute the program.
-5.Target code for the given statement is produced.
-6.Stop the program.
-```
-## PROGRAM
+# ALGORITHM
+1. Start the program.
+2. Get the three variables from statements and stored in the text file k.txt.
+3. Compile the program and give the path of the source file.
+4. Execute the program.
+5. Target code for the given statement is produced.
+6. Stop the program.
+# PROGRAM
+exp6.c
 ```
 #include <stdio.h>
 #include <stdlib.h>
@@ -75,10 +72,16 @@ int main() {
     fclose(fp);
     return 0;
 }
+
 ```
-## OUTPUT
-<img width="923" height="522" alt="image" src="https://github.com/user-attachments/assets/ab9afa77-addb-4ccf-8ce4-b8258ee97c3e" />
+exp6.txt
+```
+t1 = a + b
+t2 = t1 - c
+```
+# OUTPUT
+<img width="1521" height="1034" alt="image" src="https://github.com/user-attachments/assets/075ca36e-9a37-4fcd-9895-8c360922eff9" />
 
 
-## Result
+# Result
 The back end of the compiler is implemented successfully, and the output is verified.
